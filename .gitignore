@@ -1,0 +1,10 @@
+# Extraction artifacts
+_kaggle_results.html
+_tmp_embeddedviewer.js
+_tmp_embeddedviewer.js.map
+_tmp_embeddedviewer_raw.js.map
+_kaggle_embed_sources/
+
+# Local notes / credentials
+GH_details
+inst1.md
